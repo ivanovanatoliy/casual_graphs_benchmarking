@@ -1,0 +1,196 @@
+{
+  "config": {
+    "n_nodes": 20,
+    "mean_parents": 2.0,
+    "sample_sizes": [
+      200,
+      1000
+    ],
+    "n_systems": 2,
+    "n_replicates": 3,
+    "weight_range": [
+      0.5,
+      1.5
+    ],
+    "noise_scale": 1.0,
+    "alpha": 0.05,
+    "n_jobs": 1,
+    "seed": 7481
+  },
+  "started_at": "2026-11-06T06:01:06.883560+00:00",
+  "python": "3.14.7",
+  "platform": "Linux-7.2.14-arch1-1-x86_64-with-glibc2.44",
+  "versions": {
+    "whydra": "0.1.1",
+    "gcastle": "1.0.4",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "networkx": "3.7",
+    "pandas": "3.1.0",
+    "joblib": "1.6.0"
+  },
+  "algorithms": [
+    "StandalonePCStable",
+    "ParallelPCStable",
+    "StandaloneFCIStable",
+    "StandaloneFCIStableCached",
+    "StandaloneFCIStableParallelCached",
+    "StandaloneCFCIStable",
+    "StandaloneCFCIStableParallelCached",
+    "StandaloneRFCIStable",
+    "StandaloneGFCIStable",
+    "StandaloneFCIPlusStable",
+    "StandaloneFCIPlusStableParallelCached",
+    "StandaloneRAIOptimized",
+    "StandaloneRAIStable"
+  ],
+  "algorithm_parameters": {
+    "alpha": 0.05,
+    "indep_test": "fisherz",
+    "n_jobs": 1,
+    "verbose": false,
+    "show_progress": false
+  },
+  "generator": "gcastle.DAG.erdos_renyi; linear Gaussian IIDSimulation",
+  "endpoint_convention": "M[i,j] marks node j: absent=0, tail=-1, arrow=1, circle=2",
+  "systems": [
+    {
+      "system_id": "s01",
+      "graph_seed": 3978,
+      "system_path": "systems/s01.npz",
+      "true_edges": 44,
+      "actual_mean_parents": 2.2,
+      "density": 0.23157894736842105
+    },
+    {
+      "system_id": "s02",
+      "graph_seed": 3224,
+      "system_path": "systems/s02.npz",
+      "true_edges": 52,
+      "actual_mean_parents": 2.6,
+      "density": 0.2736842105263158
+    }
+  ],
+  "datasets": [
+    {
+      "sample_id": "n200_s01_r01",
+      "system_id": "s01",
+      "n_samples": 200,
+      "replicate": 1,
+      "sample_seed": 8524,
+      "algorithm_seed": 7312,
+      "sample_path": "samples/n200_s01_r01.npy"
+    },
+    {
+      "sample_id": "n200_s01_r02",
+      "system_id": "s01",
+      "n_samples": 200,
+      "replicate": 2,
+      "sample_seed": 5132,
+      "algorithm_seed": 329,
+      "sample_path": "samples/n200_s01_r02.npy"
+    },
+    {
+      "sample_id": "n200_s01_r03",
+      "system_id": "s01",
+      "n_samples": 200,
+      "replicate": 3,
+      "sample_seed": 7208,
+      "algorithm_seed": 1568,
+      "sample_path": "samples/n200_s01_r03.npy"
+    },
+    {
+      "sample_id": "n1000_s01_r01",
+      "system_id": "s01",
+      "n_samples": 1000,
+      "replicate": 1,
+      "sample_seed": 7891,
+      "algorithm_seed": 9905,
+      "sample_path": "samples/n1000_s01_r01.npy"
+    },
+    {
+      "sample_id": "n1000_s01_r02",
+      "system_id": "s01",
+      "n_samples": 1000,
+      "replicate": 2,
+      "sample_seed": 9346,
+      "algorithm_seed": 6600,
+      "sample_path": "samples/n1000_s01_r02.npy"
+    },
+    {
+      "sample_id": "n1000_s01_r03",
+      "system_id": "s01",
+      "n_samples": 1000,
+      "replicate": 3,
+      "sample_seed": 7199,
+      "algorithm_seed": 86,
+      "sample_path": "samples/n1000_s01_r03.npy"
+    },
+    {
+      "sample_id": "n200_s02_r01",
+      "system_id": "s02",
+      "n_samples": 200,
+      "replicate": 1,
+      "sample_seed": 3737,
+      "algorithm_seed": 7211,
+      "sample_path": "samples/n200_s02_r01.npy"
+    },
+    {
+      "sample_id": "n200_s02_r02",
+      "system_id": "s02",
+      "n_samples": 200,
+      "replicate": 2,
+      "sample_seed": 982,
+      "algorithm_seed": 5412,
+      "sample_path": "samples/n200_s02_r02.npy"
+    },
+    {
+      "sample_id": "n200_s02_r03",
+      "system_id": "s02",
+      "n_samples": 200,
+      "replicate": 3,
+      "sample_seed": 2526,
+      "algorithm_seed": 8622,
+      "sample_path": "samples/n200_s02_r03.npy"
+    },
+    {
+      "sample_id": "n1000_s02_r01",
+      "system_id": "s02",
+      "n_samples": 1000,
+      "replicate": 1,
+      "sample_seed": 7429,
+      "algorithm_seed": 4630,
+      "sample_path": "samples/n1000_s02_r01.npy"
+    },
+    {
+      "sample_id": "n1000_s02_r02",
+      "system_id": "s02",
+      "n_samples": 1000,
+      "replicate": 2,
+      "sample_seed": 6379,
+      "algorithm_seed": 9661,
+      "sample_path": "samples/n1000_s02_r02.npy"
+    },
+    {
+      "sample_id": "n1000_s02_r03",
+      "system_id": "s02",
+      "n_samples": 1000,
+      "replicate": 3,
+      "sample_seed": 3435,
+      "algorithm_seed": 2284,
+      "sample_path": "samples/n1000_s02_r03.npy"
+    }
+  ],
+  "planned_runs": 156,
+  "executions": [
+    {
+      "started_at": "2026-11-06T07:04:46.860311+00:00",
+      "workers": 4,
+      "blas_threads": 1,
+      "completed_before": 61,
+      "finished_at": "2026-11-06T07:29:45.416711+00:00"
+    }
+  ],
+  "finished_at": "2026-11-06T07:29:45.416732+00:00",
+  "successful_runs": 156
+}
